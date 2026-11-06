@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">This service monitors volume button presses to trigger the SOS alert silently when your screen is locked.</string>
+</resources>
